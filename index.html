@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMARTSPHERE - عالم الحلول الذكية</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="سمارتسفير (SMARTSPHERE) - رائد حلول المنازل الذكية الفاخرة والأجهزة المنزلية المتكاملة. تحكم متزامن وتصميم راقٍ وحياة أسهل.">
+    <meta name="keywords" content="سمارتسفير, منازل ذكية, أجهزة مطبخ ذكية, مكنسة روبوت, إنارة ذكية, تحكم ذكي, smart home, kitchen integration, Riyadh tech">
+    <meta name="author" content="SMARTSPHERE">
+    
+    <!-- Stylesheets & Fonts -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ==========================================
+       1. Header & Navigation Bar
+       ========================================== -->
+    <header>
+        <div class="container nav-wrapper">
+            <a href="#" class="logo-link">
+                <!-- Advanced SVG Logo representing SMARTSPHERE -->
+                <svg class="brand-logo-svg" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Wifi Waves (Top Left) -->
+                    <path class="wifi-wave-1" d="M30 35C30 30 35 25 40 25" stroke="#00A3FF" stroke-width="3" stroke-linecap="round"/>
+                    <path class="wifi-wave-2" d="M24 31C24 23 31 16 40 16" stroke="#00A3FF" stroke-width="3" stroke-linecap="round"/>
+                    <path class="wifi-wave-3" d="M18 27C18 16 27 7 40 7" stroke="#190EBF" stroke-width="3" stroke-linecap="round"/>
+                    <circle cx="36" cy="39" r="3.5" fill="#00A3FF"/>
+
+                    <!-- Outer Stylized S Loop -->
+                    <path d="M50 20C66.5685 20 80 33.4315 80 50C80 66.5685 66.5685 80 50 80C36 80 27 72 25 64H38C40 68 45 70 50 70C61.0457 70 70 61.0457 70 50C70 38.9543 61.0457 30 50 30C43 30 36.5 34 32.5 40H20C24.5 28 36 20 50 20Z" fill="#190EBF"/>
+                    <path d="M50 20C33.4315 20 20 33.4315 20 50C20 56 22 62 25 67L35 59C33 56 32 53 32 50C32 40.0589 40.0589 32 50 32C59.9411 32 68 40.0589 68 50C68 59.9411 59.9411 68 50 68C42 68 37 63 35 59H24C27.5 71.5 37.5 80 50 80C66.5685 80 80 66.5685 80 50C80 33.4315 66.5685 20 50 20Z" fill="#000000" fill-opacity="0.8"/>
+                    
+                    <!-- Central Plus / Cross Symbol -->
+                    <rect x="47" y="42" width="6" height="16" rx="2" fill="#00A3FF"/>
+                    <rect x="42" y="47" width="16" height="6" rx="2" fill="#00A3FF"/>
+                </svg>
+                <span style="font-weight: 800; font-size: 1.45rem; letter-spacing: -0.03em; background: linear-gradient(135deg, #ffffff 40%, #00A3FF 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">SMARTSPHERE</span>
+            </a>
+
+            <!-- Nav Anchor Menu -->
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#" data-translate="nav-home">الرئيسية</a></li>
+                <li class="nav-item"><a href="#demo" data-translate="nav-demo">المحاكاة الذكية</a></li>
+                <li class="nav-item"><a href="#products" data-translate="nav-products">منتجاتنا</a></li>
+                <li class="nav-item"><a href="#brand" data-translate="nav-brand">هويتنا</a></li>
+                <li class="nav-item"><a href="#services" data-translate="nav-services">التركيب</a></li>
+                <li class="nav-item"><a href="https://fodilprod.github.io/" target="_blank" style="color: #e8c87a; border-bottom: 1px dashed rgba(232, 200, 122, 0.4);" data-translate="nav-academy">أكاديمية فضيل 🎓</a></li>
+            </ul>
+
+            <!-- Dynamic Actions -->
+            <div class="nav-actions">
+                <button class="lang-toggle" id="lang-btn">
+                    <span>English</span>
+                    <i class="fas fa-globe"></i>
+                </button>
+                <a href="#contact" class="btn-primary" style="padding: 10px 20px; font-size: 0.9rem;" data-translate="nav-contact">احجز استشارة</a>
+            </div>
+            
+            <button class="mobile-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ==========================================
+       2. Hero / Showcase Section
+       ========================================== -->
+    <section class="hero" id="home">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="badge" data-translate="hero-badge">مستقبل الحلول المنزلية الذكية</span>
+                <h1 class="hero-title" data-translate="hero-title">تقنيات ذكية <span>لمنزلك وحياتك</span></h1>
+                <p class="hero-description" data-translate="hero-desc">سمارتسفير تعيد تعريف المعيشة الفاخرة من خلال دمج الأجهزة والأنظمة في بيئة موحدة متناغمة. تحكم بمنزلك بكفاءة وراحة لا مثيل لهما.</p>
+                <div class="hero-actions">
+                    <a href="#products" class="btn-primary" data-translate="btn-explore">اكتشف الحلول</a>
+                    <a href="#demo" class="btn-secondary" data-translate="btn-watch">شاهد المحاكاة</a>
+                </div>
+            </div>
+            
+            <div class="hero-visual">
+                <!-- Using Storefront Image -->
+                <div class="hero-frame">
+                    <img src="assets/storefront.jpg" alt="SMARTSPHERE Smart Storefront" class="hero-image">
+                </div>
+                
+                <!-- Floating Glass Glow Card -->
+                <div class="hero-glow-card">
+                    <div class="hero-glow-icon">
+                        <i class="fas fa-wifi"></i>
+                    </div>
+                    <div class="hero-glow-text">
+                        <h4 data-translate="hero-glow-title">النظام متصل</h4>
+                        <p data-translate="hero-glow-desc">5 أجهزة ذكية نشطة الآن</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       3. Interactive Smart Hub Demo
+       ========================================== -->
+    <section class="demo-section section-padding" id="demo">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge" data-translate="demo-badge">عش التجربة الآن</span>
+                <h2 class="section-title" data-translate="demo-title">محاكاة نظام سمارتسفير الذكي</h2>
+                <p class="section-desc" data-translate="demo-desc">تفاعل مع لوحة التحكم أدناه لتجربة المزامنة الفائقة لأجهزة المطبخ والإضاءة والمكنسة الذكية في الوقت الفعلي.</p>
+            </div>
+            
+            <div class="hub-grid">
+                <!-- Left Side: Interactive Controls Dashboard -->
+                <div class="glass-card hub-controls-card">
+                    <h3 style="font-size: 1.35rem; margin-bottom: 8px;" data-translate="control-hub-title">لوحة التحكم المركزية</h3>
+                    
+                    <!-- Control 1: Lighting -->
+                    <div class="control-group">
+                        <div class="control-header">
+                            <div class="control-title">
+                                <i class="fas fa-lightbulb"></i>
+                                <span data-translate="control-light">الإضاءة المحيطية</span>
+                            </div>
+                            <label class="switch">
+                                <input type="checkbox" id="light-toggle" checked>
+                                <span class="slider"></span>
+                            </label>
+                        </div>
+                        <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 12px;" data-translate="control-light-desc">تخصيص الألوان وشدة الإضاءة</p>
+                        <div class="light-color-selector">
+                            <span class="color-dot color-neon active" data-color="neon" title="Neon Blue"></span>
+                            <span class="color-dot color-warm" data-color="warm" title="Warm White"></span>
+                            <span class="color-dot color-cool" data-color="cool" title="Cool Cyan"></span>
+                            <span class="color-dot color-sunset" data-color="sunset" title="Sunset Pink"></span>
+                        </div>
+                    </div>
+                    
+                    <!-- Control 2: Vacuum -->
+                    <div class="control-group">
+                        <div class="control-header">
+                            <div class="control-title">
+                                <i class="fas fa-robot"></i>
+                                <span data-translate="control-vacuum">مكنسة الروبوت الذكية</span>
+                            </div>
+                            <label class="switch">
+                                <input type="checkbox" id="vacuum-toggle">
+                                <span class="slider"></span>
+                            </label>
+                        </div>
+                        <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 8px;" data-translate="control-vacuum-desc">توجيه روبوت التنظيف الذاتي</p>
+                        <span id="vacuum-status-text" class="status-indicator" style="font-size: 0.85rem; font-weight: 600;" data-translate="vacuum-status-idle">جاهز في المنصة</span>
+                    </div>
+                    
+                    <!-- Control 3: Oven Temperature -->
+                    <div class="control-group">
+                        <div class="control-header">
+                            <div class="control-title">
+                                <i class="fas fa-temperature-high"></i>
+                                <span data-translate="control-oven">الفرن الذكي المدمج</span>
+                            </div>
+                            <label class="switch">
+                                <input type="checkbox" id="oven-toggle" checked>
+                                <span class="slider"></span>
+                            </label>
+                        </div>
+                        <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 12px;" data-translate="control-oven-desc">التحكم في درجة الحرارة والتسخين مسبقاً</p>
+                        <div class="temp-gauge-wrapper">
+                            <input type="range" id="oven-temp-slider" min="100" max="250" value="190" class="range-slider">
+                            <span class="temp-display" id="temp-val">190°C</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Right Side: SVG Smart Room Visual Simulator -->
+                <div class="glass-card hub-viewer-card" id="hub-room-container">
+                    <div class="hub-screen-ambient" id="hub-ambient"></div>
+                    
+                    <div class="viewer-header">
+                        <h3 style="font-size: 1.25rem; font-weight: 600;" data-translate="view-hub-title">عرض الغرفة الذكية (مباشر)</h3>
+                        <div class="system-status">
+                            <span class="status-dot"></span>
+                            <span data-translate="view-hub-desc">معاينة مرئية لتأثيرات التحكم في الغرفة</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Highly Detailed Vector Room mockup representing SMARTSPHERE components -->
+                    <svg class="hub-living-room-svg" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <!-- Gradients -->
+                            <linearGradient id="wallGradient" x1="0" y1="0" x2="0" y2="1">
+                                <stop offset="0%" stop-color="#0f172a"/>
+                                <stop offset="100%" stop-color="#07080e"/>
+                            </linearGradient>
+                            <linearGradient id="floorGradient" x1="0" y1="0" x2="0" y2="1">
+                                <stop offset="0%" stop-color="#1e293b"/>
+                                <stop offset="100%" stop-color="#0f172a"/>
+                            </linearGradient>
+                            <linearGradient id="ovenHeatGradient" x1="0" y1="0" x2="1" y2="0">
+                                <stop offset="0%" stop-color="#ea580c"/>
+                                <stop offset="50%" stop-color="#f97316"/>
+                                <stop offset="100%" stop-color="#ea580c"/>
+                            </linearGradient>
+                        </defs>
+
+                        <!-- Room Background -->
+                        <rect x="10" y="10" width="380" height="200" rx="10" fill="url(#wallGradient)" stroke="rgba(255,255,255,0.05)" stroke-width="2"/>
+                        <polygon points="10,210 390,210 370,290 30,290" fill="url(#floorGradient)"/>
+                        
+                        <!-- Room Outline Borders -->
+                        <line x1="10" y1="210" x2="390" y2="210" stroke="rgba(25, 14, 191, 0.3)" stroke-width="2"/>
+                        
+                        <!-- Ceiling Smart Lamp SVG Component -->
+                        <g id="ceiling-lamp">
+                            <rect x="180" y="10" width="40" height="15" rx="3" fill="#334155"/>
+                            <path d="M190 25 L210 25 L220 40 L180 40 Z" fill="#475569"/>
+                            <!-- Glowing Area (linked to JS lightState) -->
+                            <polygon id="room-lamp-light" points="180,40 220,40 320,210 80,210" fill="#190EBF" opacity="0.8" style="mix-blend-mode: screen; filter: drop-shadow(0 0 15px #190EBF);"/>
+                        </g>
+
+                        <!-- Wall Branded Frame / Clock -->
+                        <rect x="40" y="50" width="70" height="50" rx="5" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.08)"/>
+                        <circle cx="75" cy="75" r="16" fill="#1e293b"/>
+                        <line x1="75" y1="75" x2="75" y2="65" stroke="#00A3FF" stroke-width="2" stroke-linecap="round"/>
+                        <line x1="75" y1="75" x2="83" y2="75" stroke="#00A3FF" stroke-width="2" stroke-linecap="round"/>
+
+                        <!-- Smart Kitchen Cabinet & Oven Unit (Right side of SVG) -->
+                        <g id="kitchen-unit">
+                            <!-- Main Cabinet structure -->
+                            <rect x="250" y="80" width="110" height="130" rx="5" fill="#1e293b" stroke="rgba(255,255,255,0.05)"/>
+                            <!-- Countertop -->
+                            <rect x="245" y="120" width="120" height="8" rx="2" fill="#475569"/>
+                            
+                            <!-- Smart Oven (Integrated) -->
+                            <rect x="260" y="135" width="90" height="60" rx="4" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+                            <!-- Oven Glass Screen (Controlled by JS) -->
+                            <rect id="svg-oven-screen" x="268" y="145" width="74" height="40" rx="2" fill="url(#ovenHeatGradient)"/>
+                            <text id="svg-oven-text" x="305" y="170" font-family="'Cairo', sans-serif" font-weight="700" font-size="12" fill="#ffffff" text-anchor="middle">190°C</text>
+                            
+                            <!-- Cooktop details -->
+                            <ellipse cx="285" cy="118" rx="15" ry="2" fill="#334155"/>
+                            <ellipse cx="325" cy="118" rx="12" ry="2" fill="#334155"/>
+                        </g>
+
+                        <!-- Robotic Vacuum Cleaner (Moving Component) -->
+                        <g id="robot-vacuum" class="robot-vacuum-element" transform="translate(0, 0)">
+                            <!-- Vacuum shadow -->
+                            <ellipse cx="140" cy="255" rx="26" ry="10" fill="rgba(0,0,0,0.3)"/>
+                            <!-- Main Body -->
+                            <ellipse cx="140" cy="250" rx="24" ry="8" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+                            <!-- Logo plate -->
+                            <ellipse cx="140" cy="249" rx="12" ry="4" fill="rgba(25, 14, 191, 0.4)" stroke="#00A3FF" stroke-width="0.5"/>
+                            <line x1="135" y1="249" x2="145" y2="249" stroke="#ffffff" stroke-width="1"/>
+                            <!-- Bumper ring -->
+                            <path d="M117 251 C120 256 160 256 163 251" fill="none" stroke="#475569" stroke-width="2"/>
+                        </g>
+                    </svg>
+                    
+                    <div class="viewer-footer">
+                        <div class="room-temp-card">
+                            <span style="font-size: 0.85rem; color: var(--text-muted);" data-translate="ambient-light-label">الإضاءة المحيطية:</span>
+                            <span id="hub-light-label" style="font-size: 0.95rem; font-weight: 700; color: var(--secondary-blue);">ON</span>
+                        </div>
+                        <div class="room-temp-card">
+                            <span style="font-size: 0.85rem; color: var(--text-muted);" data-translate="room-temp-label">حرارة الفرن:</span>
+                            <span class="room-temp-val" id="footer-temp-val" style="color: var(--secondary-blue);">190°C</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       4. Product Catalog Section
+       ========================================== -->
+    <section class="catalog-section section-padding" id="products">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge" data-translate="catalog-badge">تصفح أجهزتنا الفاخرة</span>
+                <h2 class="section-title" data-translate="catalog-title">أجهزة ذكية مصممة للتكامل الكامل</h2>
+                <p class="section-desc" data-translate="catalog-desc">جميع أجهزة سمارتسفير مصنوعة بمواد متميزة وتتميز بشاشات ذكية متصلة تدعم التحكم الصوتي والتحكم عن بعد.</p>
+            </div>
+            
+            <div class="catalog-split">
+                <!-- Using Kitchen Image as Visual -->
+                <div class="catalog-visual">
+                    <img src="assets/kitchen.jpg" alt="SMARTSPHERE Smart Kitchen Lineup">
+                    <span class="catalog-overlay-tag" data-translate="catalog-overlay">مطبخ سمارتسفير المتكامل</span>
+                </div>
+                
+                <!-- Detailed Products List -->
+                <div class="catalog-list">
+                    <!-- Product 1 -->
+                    <div class="product-item">
+                        <div class="product-icon">
+                            <i class="fas fa-tablet-alt"></i>
+                        </div>
+                        <div class="product-details">
+                            <h3 data-translate="prod-hub-title">الشاشة الذكية المركزية</h3>
+                            <p data-translate="prod-hub-desc">شاشة تحكم متطورة تعمل باللمس تُثبّت على الحائط أو الثلاجة لإدارة جميع أنظمة المنزل والإضاءة والأجهزة الذكية.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Product 2 -->
+                    <div class="product-item">
+                        <div class="product-icon">
+                            <i class="fas fa-fire"></i>
+                        </div>
+                        <div class="product-details">
+                            <h3 data-translate="prod-oven-title">الفرن الذكي المدمج</h3>
+                            <p data-translate="prod-oven-desc">يتميز بشاشة لمس تفاعلية ونظام طهي استشعاري دقيق مع إمكانية التحكم الكامل وتلقي التنبيهات عبر تطبيق الهاتف.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Product 3 -->
+                    <div class="product-item">
+                        <div class="product-icon">
+                            <i class="fas fa-snowflake"></i>
+                        </div>
+                        <div class="product-details">
+                            <h3 data-translate="prod-fridge-title">الثلاجة الذكية الفاخرة</h3>
+                            <p data-translate="prod-fridge-desc">شاشات لمس تفاعلية على الأبواب، تبريد ذكي موفر للطاقة، وإدارة ذكية للمخزون متصلة بالإنترنت والشبكة المنزلية.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Product 4 -->
+                    <div class="product-item">
+                        <div class="product-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <div class="product-details">
+                            <h3 data-translate="prod-vacuum-title">المكنسة الكهربائية الذكية</h3>
+                            <p data-translate="prod-vacuum-desc">روبوت تنظيف ذاتي متطور بخرائط ليزرية للمنزل، تفريغ آلي للأتربة، واتصال مباشر بالشاشة المركزية وتطبيق سمارتسفير.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       5. Brand guidelines Showcase
+       ========================================== -->
+    <section class="brand-board-section section-padding" id="brand">
+        <div class="container board-wrapper">
+            <div class="section-header">
+                <span class="badge" data-translate="brand-badge">تصميم وحرفية متميزة</span>
+                <h2 class="section-title" data-translate="brand-title">الهوية البصرية وقيم العلامة التجارية</h2>
+                <p class="section-desc" data-translate="brand-desc">تجسد هوية سمارتسفير التقارب المثالي بين التكنولوجيا الفائقة والجماليات الراقية. نحن نؤمن بأن الحلول الذكية يجب أن تكون متكاملة بصرية ووظيفية.</p>
+            </div>
+            
+            <!-- Using Corporate Guidelines (Brand Board) Image -->
+            <div class="board-container">
+                <img src="assets/brand-board.jpg" alt="SMARTSPHERE Brand Guidelines Guidelines Board" class="board-img">
+            </div>
+            
+            <!-- Visual Value blocks -->
+            <div class="board-info-cards">
+                <!-- Val 1 -->
+                <div class="glass-card info-card">
+                    <h4 data-translate="brand-val-1-num">01</h4>
+                    <h3 style="margin-bottom: 12px;" data-translate="brand-val-1-title">تكامل تام</h3>
+                    <p style="font-size: 0.95rem; color: var(--text-muted);" data-translate="brand-val-1-desc">أنظمة متناغمة تعمل كجهاز واحد متكامل.</p>
+                </div>
+                
+                <!-- Val 2 -->
+                <div class="glass-card info-card">
+                    <h4 data-translate="brand-val-2-num">02</h4>
+                    <h3 style="margin-bottom: 12px;" data-translate="brand-val-2-title">تصميم فاخر</h3>
+                    <p style="font-size: 0.95rem; color: var(--text-muted);" data-translate="brand-val-2-desc">جماليات عصرية تضيف لمسة فنية لبيتك.</p>
+                </div>
+                
+                <!-- Val 3 -->
+                <div class="glass-card info-card">
+                    <h4 data-translate="brand-val-3-num">03</h4>
+                    <h3 style="margin-bottom: 12px;" data-translate="brand-val-3-title">استدامة ذكية</h3>
+                    <p style="font-size: 0.95rem; color: var(--text-muted);" data-translate="brand-val-3-desc">توفير فائق للطاقة وتدبير ذكي للموارد المنزلية.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       5b. Fodil Academy Showcase Section (Educational Partnership)
+       ========================================== -->
+    <section class="academy-promo-section section-padding" style="position: relative; background: radial-gradient(circle at center, rgba(197, 160, 89, 0.04) 0%, transparent 70%);">
+        <div class="container">
+            <div class="glass-card" style="border-color: rgba(197, 160, 89, 0.2); box-shadow: 0 20px 50px rgba(197, 160, 89, 0.03), 0 0 30px rgba(197, 160, 89, 0.02);">
+                <div class="hero-grid" style="align-items: center; gap: 40px;">
+                    <div class="hero-content">
+                        <span class="badge" style="background: rgba(197, 160, 89, 0.1); border-color: rgba(197, 160, 89, 0.3); color: #e8c87a;" data-translate="acad-promo-badge">الشريك التعليمي المعتمد</span>
+                        <h2 class="section-title" style="font-size: clamp(2rem, 3vw, 2.8rem); margin-bottom: 16px; background: linear-gradient(135deg, #ffffff 0%, #e8c87a 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent;" data-translate="acad-promo-title">أكاديمية فضيل للتصميم والفنون البصرية</h2>
+                        <p style="color: var(--text-muted); margin-bottom: 30px; font-size: 1.05rem;" data-translate="acad-promo-desc">اكتشف التلاقي الفريد بين دقة العلم وفخامة الفن السينمائي. تقدّم أكاديمية فضيل مسارات تفاعلية متقدمة ومحاكيات مونتاج مبتكرة لصقل مواهبك الرقمية.</p>
+                        <a href="https://fodilprod.github.io/" target="_blank" class="btn-primary" style="background: linear-gradient(135deg, #C5A059, #e8c87a); color: #000000; box-shadow: 0 4px 20px rgba(197, 160, 89, 0.3);" data-translate="acad-promo-btn">زر الأكاديمية وابدأ التعلم 🎓</a>
+                    </div>
+                    <div class="hero-visual">
+                        <div class="hero-frame" style="border-color: rgba(197, 160, 89, 0.15); box-shadow: 0 20px 40px rgba(0,0,0,0.6), 0 0 25px rgba(197, 160, 89, 0.1); aspect-ratio: 1.35; width: 100%; max-width: 500px;">
+                            <!-- Using Fodil Academy's High Quality Image -->
+                            <img src="assets/brand-board.jpg" alt="Fodil Design Academy Visual Challenge" class="hero-image">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       6. Smart Installation Services
+       ========================================== -->
+    <section class="services-section section-padding" id="services">
+        <div class="container services-grid">
+            <!-- Left Side: Custom Fleet & Setup Mockup -->
+            <div class="service-mockups">
+                <div class="mockup-main">
+                    <img src="assets/van-technician.jpg" alt="SMARTSPHERE Support Vehicle & Expert Setup">
+                    <span class="mockup-label" data-translate="service-label-1">فريق التركيب والدعم الفني الميداني</span>
+                </div>
+            </div>
+            
+            <!-- Right Side: Services bullet description -->
+            <div class="services-info">
+                <span class="badge" data-translate="service-badge">الخدمات المهنية والتركيب</span>
+                <h2 class="section-title" style="margin-bottom: 24px;" data-translate="service-title">تركيب احترافي بواسطة خبراء معتمدين</h2>
+                <p style="color: var(--text-muted); margin-bottom: 40px;" data-translate="service-desc">لا يقتصر عملنا على توفير الأجهزة، بل نقوم بتصميم وتمديد وتثبيت نظامك المنزلي بالكامل عبر أسطول سياراتنا وفريق مهندسينا المعتمدين.</p>
+                
+                <div class="features-list">
+                    <!-- Feat 1 -->
+                    <div class="feature-check-item">
+                        <div class="feature-check-icon"><i class="fas fa-check"></i></div>
+                        <div class="feature-check-text">
+                            <h4 data-translate="service-feat-1-title">استشارة وتخطيط ميداني مجاني</h4>
+                            <p data-translate="service-feat-1-desc">يقوم مهندسونا بزيارة منزلك لرسم وتحديد المخطط الأمثل للأجهزة والشبكات.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Feat 2 -->
+                    <div class="feature-check-item">
+                        <div class="feature-check-icon"><i class="fas fa-check"></i></div>
+                        <div class="feature-check-text">
+                            <h4 data-translate="service-feat-2-title">تركيب سريع وتكامل للأنظمة</h4>
+                            <p data-translate="service-feat-2-desc">نقوم بتركيب الشاشات والأجهزة وربطها بالشبكة وضمان تزامنها في ساعات معدودة.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Feat 3 -->
+                    <div class="feature-check-item">
+                        <div class="feature-check-icon"><i class="fas fa-check"></i></div>
+                        <div class="feature-check-text">
+                            <h4 data-translate="service-feat-3-title">دعم فني وضمان شامل</h4>
+                            <p data-translate="service-feat-3-desc">ضمان ذهبي ممتد على جميع الأجهزة مع خدمة دعم وصيانة منزلية سريعة.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       7. Reviews / Testimonials Section
+       ========================================== -->
+    <section class="testimonials-section section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge" data-translate="reviews-badge">آراء عملائنا</span>
+                <h2 class="section-title" data-translate="reviews-title">ثقة متبادلة وتجارب غيرت مفهوم الحياة اليومية</h2>
+                <p class="section-desc" data-translate="reviews-desc">استمع إلى ما يقوله عملاؤنا الفخورون بامتلاك نظام سمارتسفير المتكامل في منازلهم.</p>
+            </div>
+            
+            <div class="reviews-grid">
+                <!-- Review 1 -->
+                <div class="glass-card review-card">
+                    <div>
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="review-text" data-translate="rev-1-text">تحويل منزلي إلى نظام سمارتسفير كان أفضل قرار اتخذته. التحكم التلقائي بالفرن والثلاجة عبر الشاشة المركزية يمنحني شعوراً بالأمان والرفاهية التي لم أعهدها من قبل.</p>
+                    </div>
+                    <div class="reviewer-profile">
+                        <div class="reviewer-avatar">أ</div>
+                        <div class="reviewer-info">
+                            <h5 data-translate="rev-1-name">أحمد السعيد</h5>
+                            <p data-translate="rev-1-title">مالك فيلا ذكية - الرياض</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Review 2 -->
+                <div class="glass-card review-card">
+                    <div>
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="review-text" data-translate="rev-2-text">بصفتي مهندسة ديكور، أهتم بالتفاصيل البصرية كثيراً. شعار وهوية سمارتسفير على الأجهزة يتناسبان بشكل مذهل مع المطابخ العصرية، والأداء التقني يفوق كل التوقعات.</p>
+                    </div>
+                    <div class="reviewer-profile">
+                        <div class="reviewer-avatar">س</div>
+                        <div class="reviewer-info">
+                            <h5 data-translate="rev-2-name">سارة الهاشم</h5>
+                            <p data-translate="rev-2-title">مهندسة ديكور - دبي</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Review 3 -->
+                <div class="glass-card review-card">
+                    <div>
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="review-text" data-translate="rev-3-text">المكنسة الذكية تعمل بجدولة مثالية، والنظام متزامن بالكامل مع هاتفي. التركيب كان سريعاً واحترافياً، وسيارات الخدمة مجهزة بكل ما تحتاجه التقنية الحديثة.</p>
+                    </div>
+                    <div class="reviewer-profile">
+                        <div class="reviewer-avatar">خ</div>
+                        <div class="reviewer-info">
+                            <h5 data-translate="rev-3-name">خالد بن سعيد</h5>
+                            <p data-translate="rev-3-title">رائد أعمال - جدة</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       8. Booking & Contact Form
+       ========================================== -->
+    <section class="contact-section section-padding" id="contact">
+        <div class="container contact-grid">
+            <!-- Contact details info -->
+            <div class="contact-info">
+                <span class="badge" data-translate="contact-badge">ابدأ رحلتك اليوم</span>
+                <h3 data-translate="contact-title">احجز استشارتك المنزلية المجانية الآن</h3>
+                <p data-translate="contact-desc">تواصل مع مستشارينا لتصميم النظام الذكي الأمثل لمنزلك وتلقي عرض أسعار مخصص لاحتياجاتك الفاخرة.</p>
+                
+                <div class="contact-details-list">
+                    <!-- Detail 1 -->
+                    <div class="contact-detail-item">
+                        <div class="contact-detail-icon"><i class="fas fa-phone-alt"></i></div>
+                        <div class="contact-detail-text">
+                            <span data-translate="contact-det-1-span">اتصل بنا مباشرة</span>
+                            <h4 data-translate="contact-det-1-val">+966 12 345 6789</h4>
+                        </div>
+                    </div>
+                    
+                    <!-- Detail 2 -->
+                    <div class="contact-detail-item">
+                        <div class="contact-detail-icon"><i class="fas fa-envelope"></i></div>
+                        <div class="contact-detail-text">
+                            <span data-translate="contact-det-2-span">بريدنا الإلكتروني</span>
+                            <h4 data-translate="contact-det-2-val">solutions@smartsphere.com</h4>
+                        </div>
+                    </div>
+                    
+                    <!-- Detail 3 -->
+                    <div class="contact-detail-item">
+                        <div class="contact-detail-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div class="contact-detail-text">
+                            <span data-translate="contact-det-3-span">المقر الرئيسي للمبيعات</span>
+                            <h4 data-translate="contact-det-3-val">طريق الملك عبدالعزيز، الرياض، المملكة العربية السعودية</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Booking glassmorphic form -->
+            <div class="glass-card">
+                <form class="contact-form" id="booking-form">
+                    <div class="form-group">
+                        <label class="form-label" data-translate="form-name">الاسم الكامل</label>
+                        <input type="text" class="form-input" data-translate="form-name-ph" placeholder="أدخل اسمك هنا..." required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" data-translate="form-email">البريد الإلكتروني</label>
+                        <input type="email" class="form-input" data-translate="form-email-ph" placeholder="username@domain.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" data-translate="form-phone">رقم الجوال</label>
+                        <input type="tel" class="form-input" data-translate="form-phone-ph" placeholder="05xxxxxxxx" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" data-translate="form-area">نوع العقار</label>
+                        <select class="form-input" required>
+                            <option value="apartment" data-translate="form-area-opt1">شقة سكنية</option>
+                            <option value="villa" data-translate="form-area-opt2">فيلا مستقلة</option>
+                            <option value="commercial" data-translate="form-area-opt3">مجمع تجاري / مكتب</option>
+                        </select>
+                    </div>
+                    <div class="form-group form-group-full">
+                        <label class="form-label" data-translate="form-msg">تفاصيل إضافية / ملاحظات</label>
+                        <textarea class="form-input" data-translate="form-msg-ph" placeholder="أخبرنا المزيد عن العقار أو الأجهزة التي تود دمجها..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary form-submit-btn" data-translate="btn-submit">إرسال طلب الاستشارة</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       9. Footer
+       ========================================== -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo-link">
+                    <!-- Simple SVG Logo -->
+                    <svg class="brand-logo-svg" style="height: 38px;" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="47" y="42" width="6" height="16" rx="2" fill="#00A3FF"/>
+                        <rect x="42" y="47" width="16" height="6" rx="2" fill="#00A3FF"/>
+                        <path d="M50 20C66.5685 20 80 33.4315 80 50C80 66.5685 66.5685 80 50 80C36 80 27 72 25 64H38C40 68 45 70 50 70C61.0457 70 70 61.0457 70 50C70 38.9543 61.0457 30 50 30C43 30 36.5 34 32.5 40H20C24.5 28 36 20 50 20Z" fill="#190EBF"/>
+                    </svg>
+                    <span style="font-weight: 800; font-size: 1.25rem; letter-spacing: -0.03em; color: #ffffff;">SMARTSPHERE</span>
+                </a>
+                <p class="footer-desc" data-translate="footer-desc">سمارتسفير (سمارتسفير) - الرائد الإقليمي في تقديم وتصميم حلول المنازل الذكية الفاخرة والأجهزة المنزلية المتكاملة.</p>
+            </div>
+            
+            <!-- Col 1 -->
+            <div>
+                <h4 class="footer-links-title" data-translate="footer-col-1">أجهزة سمارتسفير</h4>
+                <ul class="footer-links-list">
+                    <li><a href="#products" data-translate="footer-link-tech">الشاشات المركزية</a></li>
+                    <li><a href="#products" data-translate="footer-link-kitchen">المطبخ الذكي</a></li>
+                    <li><a href="#products" data-translate="footer-link-clean">روبوتات التنظيف</a></li>
+                    <li><a href="#products" data-translate="footer-link-spec">المواصفات الفنية</a></li>
+                </ul>
+            </div>
+            
+            <!-- Col 2 -->
+            <div>
+                <h4 class="footer-links-title" data-translate="footer-col-2">العلامة التجارية</h4>
+                <ul class="footer-links-list">
+                    <li><a href="#brand" data-translate="footer-link-about">من نحن</a></li>
+                    <li><a href="#brand" data-translate="footer-link-identity">دليل الهوية البصرية</a></li>
+                    <li><a href="#services" data-translate="footer-link-careers">الوظائف المتاحة</a></li>
+                    <li><a href="#brand" data-translate="footer-link-news">الأخبار والابتكارات</a></li>
+                    <li><a href="https://fodilprod.github.io/" target="_blank" style="color: #e8c87a;" data-translate="footer-link-academy">أكاديمية فضيل 🎓</a></li>
+                </ul>
+            </div>
+            
+            <!-- Col 3 -->
+            <div>
+                <h4 class="footer-links-title" data-translate="footer-col-3">روابط قانونية</h4>
+                <ul class="footer-links-list">
+                    <li><a href="#" data-translate="footer-link-privacy">سياسة الخصوصية</a></li>
+                    <li><a href="#" data-translate="footer-link-terms">شروط الاستخدام</a></li>
+                    <li><a href="#" data-translate="footer-link-warranty">سياسة الضمان الفاخر</a></li>
+                    <li><a href="#" data-translate="footer-link-support">مركز المساعدة والدعم</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="container footer-bottom">
+            <p id="copyright-text" data-translate="footer-copy">جميع الحقوق محفوظة © 2026 سمارتسفير. عالم الحلول الذكية.</p>
+            <div class="social-links">
+                <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Main JS script -->
+    <script src="js/main.js"></script>
+</body>
+</html>
